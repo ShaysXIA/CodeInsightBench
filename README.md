@@ -80,7 +80,7 @@ If you want to use models from `--model_source api` (e.g., OpenAI, Claude, Gemin
     "model_name": "claude-3-5-haiku-20241022"
   }
 }
-
+```
 
 ## Dataset & Data Layout
 
