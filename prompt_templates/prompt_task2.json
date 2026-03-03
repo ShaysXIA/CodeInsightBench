@@ -1,0 +1,4 @@
+{
+  "instruction": "You are a code review expert tasked with analyzing a series of code submissions to determine their logical order. You are given a problem and out-of-order code submission history. Each submission is marked with a unique ID in the format [ID: xxxx]. Your task is carefully analyze the code under each ID to determine the most likely order they were written in, from the earliest (typically more incorrect) to the latest (typically more correct or refined).Consider factors such as syntax errors, logic issues, completeness, and quality improvements.\\nOutput Format:Provide a JSON array listing the IDs in the inferred logical order.Only output the ID strings, in order, like this:\\n  [\"abc123\", \"xyz789\"]\\n- Do NOT copy the example output or use placeholder values. Base your reasoning only on the provided submissions.",
+  "format": "Problem: {question}\\nSubmissions:\\n{submission_list}"
+}

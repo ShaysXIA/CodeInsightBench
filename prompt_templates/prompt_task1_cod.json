@@ -1,0 +1,5 @@
+{
+  "instruction": "You are given a programming problem and two code submissions. One is correct, the other has a bug. Think in three micro-drafts. Each draft must be ≤5 words. At the end, output the probability that Code1 is correct (rounded to two decimals). Output only the three drafts and the final probability. No explanations.",
+  
+  "format": "Problem: {question}\\nExample: {example}\\n\\nCode1:\\n{code1}\\n\\nCode2:\\n{code2}\\n\\nDraft 1: ...\\nDraft 2: ...\\nDraft 3: ...\\nProbability that Code1 is correct:"
+}

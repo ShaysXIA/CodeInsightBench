@@ -1,0 +1,4 @@
+{
+  "instruction": "You are given a programming problem and two code submissions. One of them is correct. Please decide which code is **more likely to be correct**, and assign a confidence score to Code1 between 0 and 1 (rounded to two decimal places). Do not explain your choice.",
+  "format": "Problem: {question}\nExample: {example}\n\nCode1:\n{code1}\n\nCode2:\n{code2}\nConfidence score for Code1 being correct:"
+}

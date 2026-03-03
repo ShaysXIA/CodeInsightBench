@@ -1,0 +1,51 @@
+########################
+# Python & venv
+########################
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+
+########################
+# Jupyter
+########################
+.ipynb_checkpoints/
+
+########################
+# Outputs & logs
+########################
+output/
+logs/
+*.log
+
+########################
+# Data files
+########################
+# Ignore all benchmark data from git; datasets are hosted on HuggingFace.
+codeforces_data/**
+!codeforces_data/.gitkeep
+!codeforces_data/subset/
+codeforces_data/subset/**
+!codeforces_data/subset/*.py
+
+# New data layout (JSONL files under data/)
+data/**
+!data/.gitkeep
+
+# Evaluation metadata
+model_type.csv
+
+########################
+# Editor / OS
+########################
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+

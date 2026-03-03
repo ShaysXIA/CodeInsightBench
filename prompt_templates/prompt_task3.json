@@ -1,0 +1,4 @@
+{
+  "instruction": "Compare two correct solutions to the same problem, written in the same language. Focus on their runtime performance based on both the provided code and execution times.",
+  "format": "Problem: {question}\nExample: {example}\n\nCode1:\n{code1}\n\nCode2:\n{code2}\n\nWhich code is more efficient?\n\nThe answer is: <Only return one number: 1 if Code1 is faster, 2 if Code2 is faster, or 0 if the difference is negligible (<20%). Do not explain or output anything else.>"
+}

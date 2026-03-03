@@ -1,0 +1,7 @@
+{
+  "claude-3-5-haiku":{
+    "api_key": "your_api_key",
+    "base_url": "your_base_url",
+    "model_name": "claude-3-5-haiku-20241022"
+    }
+}

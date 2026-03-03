@@ -1,0 +1,4 @@
+{
+  "instruction": "Below is a programming problem, followed by two code submissions. One of them is correct. Please determine the probability that Code1 is correct. The probability should be a value between 0 and 1, rounded to two decimal places. Do not provide any additional explanation or details.",
+  "format": "Problem: {question}\nExample: {example}\n\nCode1:\n{code1}\n\nCode2:\n{code2}\nProbability that Code1 is correct:"
+}
